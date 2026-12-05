@@ -26,7 +26,7 @@ Aplikasi Flutter untuk mengenal **jalur pendakian gunung di Indonesia**: ringkas
 
 ## Tampilan Aplikasi
 
-### 1. Dashboard (Beranda)
+### 1. Dashboard (Beranda) 
 
 ![Dashboard](screenshots/01-dashboard.png)
 
